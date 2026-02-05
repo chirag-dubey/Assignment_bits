@@ -1,0 +1,8 @@
+Command: cd ~/Downloads/Assignment/Question4
+Explanation: This command changes the current working directory to the Question4 folder where the script and email file are stored.
+
+Command: chmod +x emailcleaner.sh
+Explanation: This command gives execute permission to the email cleaner script so it can be executed from the terminal.
+
+Command: ./emailcleaner.sh
+Explanation: The script reads email addresses from emails.txt, separates valid and invalid emails using grep with a regular expression, removes duplicate valid entries using sort and uniq, and stores the results in valid.txt and invalid.txt.

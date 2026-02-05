@@ -1,0 +1,4 @@
+
+cd ~/Downloads/Assignment/Question3
+chmod +x validate_results.sh
+./validate_results.sh

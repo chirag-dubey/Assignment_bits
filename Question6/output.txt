@@ -1,0 +1,4 @@
+Longest word: repetitive
+Shortest word: is
+Average word length: 6.77
+Total unique words:       13

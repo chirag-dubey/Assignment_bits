@@ -1,0 +1,3 @@
+cd ~/Downloads/Assignment/Question6
+chmod +x metrics.sh
+./metrics.sh

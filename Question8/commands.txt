@@ -1,0 +1,7 @@
+cd ~/Downloads/Assignment/Question8
+mkdir testdir
+echo "File one" > testdir/a.txt
+echo "File two" > testdir/b.txt
+echo "File three" > testdir/c.txt
+chmod +x bg_move.sh
+./bg_move.sh testdir

@@ -1,0 +1,20 @@
+Command: cd ~/Downloads/Assignment/Question8
+Explanation: This command changes the current working directory to Question8 where the background move script and test directory are located.
+
+Command: mkdir testdir
+Explanation: This command creates a directory named testdir which is used as the input directory for testing the script.
+
+Command: echo "File one" > testdir/a.txt
+Explanation: This command creates a file a.txt inside testdir with sample content.
+
+Command: echo "File two" > testdir/b.txt
+Explanation: This command creates a file b.txt inside testdir with sample content.
+
+Command: echo "File three" > testdir/c.txt
+Explanation: This command creates a file c.txt inside testdir with sample content.
+
+Command: chmod +x bg_move.sh
+Explanation: This command gives execute permission to the bg_move.sh script so it can be run from the terminal.
+
+Command: ./bg_move.sh testdir
+Explanation: The script moves each file from testdir into the backup directory in the background using the & operator, displays the script PID using $$, shows the PID of each background process using $!, and waits for all background processes to finish using the wait command.

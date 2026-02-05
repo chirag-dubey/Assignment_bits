@@ -1,0 +1,3 @@
+cd ~/Downloads/Assignment/Question7
+chmod +x patterns.sh
+./patterns.sh

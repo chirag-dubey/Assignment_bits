@@ -1,0 +1,23 @@
+chirag@Chirags-MacBook-Air Question8 % cd ~/Downloads/Assignment/Question8
+
+chirag@Chirags-MacBook-Air Question8 % mkdir testdir
+echo "File one" > testdir/a.txt
+echo "File two" > testdir/b.txt
+echo "File three" > testdir/c.txt
+
+mkdir: testdir: File exists
+chirag@Chirags-MacBook-Air Question8 % chmod +x bg_move.sh
+
+chirag@Chirags-MacBook-Air Question8 % ./bg_move.sh testdir
+
+Script PID: 14015
+Starting background move operations...
+Moved a.txt in background with PID 14017
+Moved b.txt in background with PID 14019
+Moved c.txt in background with PID 14021
+All background move operations completed.
+chirag@Chirags-MacBook-Air Question8 % 
+
+
+
+

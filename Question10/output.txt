@@ -1,0 +1,7 @@
+
+Parent process PID: 14590
+Parent running indefinitely...
+Child 1 sending SIGTERM to parent.
+
+Parent received SIGTERM. Cleaning up and exiting gracefully.
+chirag@Chirags-MacBook-Air Question10 % Child 2 sending SIGINT to parent.

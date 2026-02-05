@@ -1,0 +1,11 @@
+Command: cd ~/Downloads/Assignment/Question2
+Explanation: This command changes the current working directory to the Question2 folder where the log analysis script and log file are located.
+
+Command: cat > logfile.txt << EOF
+Explanation: This command creates a sample log file named logfile.txt and writes multiple log entries into it using a here-document.
+
+Command: chmod +x log_analyze.sh
+Explanation: This command grants execute permission to the log analysis script so it can be run directly from the terminal.
+
+Command: ./log_analyze.sh logfile.txt
+Explanation: The script validates the log file, counts total log entries and the number of INFO, WARNING, and ERROR messages, identifies the most recent ERROR entry, and generates a summary report file with the current date.

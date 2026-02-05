@@ -1,0 +1,3 @@
+cd ~/Downloads/Assignment/Question5
+chmod +x sync.sh
+./sync.sh

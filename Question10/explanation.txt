@@ -1,0 +1,5 @@
+Command: gcc signal_handling.c -o signal_handling
+Explanation: This command compiles the C program that demonstrates signal handling using SIGTERM and SIGINT.
+
+Command: ./signal_handling
+Explanation: The program creates two child processes where one sends SIGTERM after 5 seconds and the other sends SIGINT after 10 seconds, while the parent process runs indefinitely and handles each signal differently using signal handlers before exiting gracefully.

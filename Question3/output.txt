@@ -1,0 +1,15 @@
+Students who failed in exactly ONE subject:
+------------------------------------------
+101, Ankit
+103, Rahul
+
+Students who passed in ALL subjects:
+-----------------------------------
+102, Neha
+104, Priya
+
+Summary:
+--------
+Students failed in exactly one subject: 2
+Students passed in all subjects: 2
+chirag@Chirags-MacBook-Air Question3 % 

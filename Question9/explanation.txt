@@ -1,0 +1,5 @@
+Command: gcc zombie_prevention.c -o zombie_prevention
+Explanation: This command compiles the C program that demonstrates zombie process prevention using fork and wait system calls.
+
+Command: ./zombie_prevention
+Explanation: The program creates multiple child processes using fork(), each child terminates after execution, and the parent process uses wait() to collect the exit status of each child, prints their PIDs, and ensures that no zombie processes remain.

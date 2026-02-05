@@ -1,0 +1,9 @@
+Command1 chmod +x analyze.sh
+
+Command2 ./analyze.sh analyze.sh
+
+Command3 ./analyze.sh screenshots
+
+Command4 ./analyze.sh
+
+Command5 ./analyze.sh wrongpath

@@ -1,0 +1,7 @@
+Total log entries: 4
+INFO messages: 1
+WARNING messages: 1
+ERROR messages: 2
+Most recent ERROR:
+2025-01-12 10:17:10 ERROR Network timeout
+Report generated: logsummary_2026-02-05.txt

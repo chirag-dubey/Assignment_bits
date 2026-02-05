@@ -1,0 +1,7 @@
+abc123@gmail.com
+john99@yahoo.com
+abc@gmail.com
+abc@gmail
+abc@123.com
+abc123@gmail.com
+test_user@domain.com

@@ -1,0 +1,15 @@
+
+Command1
+Explanation: This command gives execute permission to the shell script so that it can be run directly from the terminal.
+
+Command2
+Explanation: The script identified the given argument as a file and displayed the number of lines, words, and characters using the wc command.
+
+Command3
+Explanation: The script detected the argument as a directory and calculated the total number of files and the number of .txt files using the find command.
+
+Command4
+Explanation: Since no argument was provided, the script displayed an error message indicating that exactly one argument is required.
+
+Command5
+Explanation: The script checked for the existence of the given path and displayed an error message when the path was not found.

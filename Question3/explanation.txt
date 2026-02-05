@@ -1,0 +1,8 @@
+Command: cd ~/Downloads/Assignment/Question3
+Explanation: This command changes the current directory to Question3 where the script and marks file are located.
+
+Command: chmod +x validate_results.sh
+Explanation: This command gives execute permission to the shell script so it can be run from the terminal.
+
+Command: ./validate_results.sh
+Explanation: The script reads student marks from marks.txt, checks pass or fail status for each subject using conditionals and arithmetic operations, prints students who failed in exactly one subject, prints students who passed all subjects, and displays the count for each category.

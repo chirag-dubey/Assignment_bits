@@ -1,0 +1,3 @@
+cd ~/Downloads/Assignment/Question9
+gcc zombie_prevention.c -o zombie_prevention
+./zombie_prevention

@@ -1,0 +1,9 @@
+
+Parent process PID: 14320
+Child process 1 created with PID: 14321
+Child process 2 created with PID: 14322
+Child process 3 created with PID: 14323
+Parent cleaned up child with PID: 14321
+Parent cleaned up child with PID: 14322
+Parent cleaned up child with PID: 14323
+All child processes cleaned up. No zombies remain.

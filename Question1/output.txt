@@ -1,0 +1,8 @@
+The argument is a file.
+Lines:       34
+Words:      137
+Characters:      744
+Error: The specified path does not exist.
+Error: Please provide exactly one argument.
+Error: The specified path does not exist.
+chirag@Chirags-MacBook-Air Question1 % 

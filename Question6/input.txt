@@ -1,0 +1,4 @@
+Linux scripting is powerful and efficient
+Shell scripts automate repetitive tasks
+Efficiency matters
+

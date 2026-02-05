@@ -1,0 +1,12 @@
+Files present only in dirA:
+---------------------------
+file2.txt
+
+Files present only in dirB:
+---------------------------
+file3.txt
+
+Files present in both directories (content comparison):
+-------------------------------------------------------
+file1.txt : SAME content
+file4.txt : DIFFERENT content
